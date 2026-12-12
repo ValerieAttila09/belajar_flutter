@@ -35,15 +35,16 @@ Future<void> main() async {
           AndroidFlutterLocalNotificationsPlugin>()
       ?.createNotificationChannel(smartHomeChannel);
 
- const androidInit = AndroidInitializationSettings('@mipmap/ic_launcher');
+  const androidInit = AndroidInitializationSettings('@mipmap/ic_launcher');
   await notifPlugin.initialize(
     settings: const InitializationSettings(android: androidInit),
   );
 
   // 3. Inisialisasi Supabase
   await Supabase.initialize(
-    url: 'https://szrrlkhzaqdoigzkufqq.supabase.co/rest/v1/',
-    anonKey: '- eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN6cnJsa2h6YXFkb2lnemt1ZnFxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5NTMzNzUsImV4cCI6MjExMjUyOTM3NX0.IiA0S82bt-v5lnCEDkKPt2jULfxIvR0sHlwJ2j88J5c',
+    url: 'https://szrrlkhzaqdoigzkufqq.supabase.co',
+    anonKey:
+        'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InN6cnJsa2h6YXFkb2lnemt1ZnFxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY5NTMzNzUsImV4cCI6MjExMjUyOTM3NX0.IiA0S82bt-v5lnCEDkKPt2jULfxIvR0sHlwJ2j88J5c',
   );
 
   // 4. Daftarkan FCM Token HP ke tabel device_tokens
@@ -637,9 +638,7 @@ class _DashboardScreenState extends State<DashboardScreen> {
                         margin: const EdgeInsets.only(bottom: 8),
                         child: ListTile(
                           leading: Icon(
-                            isGas
-                                ? Icons.local_fire_department
-                                : Icons.sensors,
+                            isGas ? Icons.local_fire_department : Icons.sensors,
                             color: isGas ? Colors.red : Colors.deepOrange,
                           ),
                           title: Text(
