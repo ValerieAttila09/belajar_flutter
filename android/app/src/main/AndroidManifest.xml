@@ -1,4 +1,7 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- WAJIB DI SINI (DI ATAS <application>) -->
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
     <application
         android:label="flutter_application_1"
         android:name="${applicationName}"
@@ -31,10 +34,8 @@
             android:name="flutterEmbedding"
             android:value="2" />
         <meta-data
-    android:name="com.google.firebase.messaging.default_notification_channel_id"
-    android:value="smart_home_alert_channel" />
-    <uses-permission android:name="android.permission.INTERNET"/>
-    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+            android:name="com.google.firebase.messaging.default_notification_channel_id"
+            android:value="smart_home_alert_channel" />
     </application>
     <!-- Required to query activities that can process text, see:
          https://developer.android.com/training/package-visibility and

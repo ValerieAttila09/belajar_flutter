@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "809677666737",
+    "firebase_url": "https://strong-aegis-476412-c7-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "strong-aegis-476412-c7",
+    "storage_bucket": "strong-aegis-476412-c7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809677666737:android:70d70ac7c2b3d3fbb96590",
+        "android_client_info": {
+          "package_name": "com.example.kafe_kita"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoardYL5r2rg-ZEfiiJGz8gjkHfsnLi6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:809677666737:android:8648efec70cff7cfb96590",
+        "android_client_info": {
+          "package_name": "com.trionix_smart_home"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDoardYL5r2rg-ZEfiiJGz8gjkHfsnLi6A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
